@@ -1,0 +1,27 @@
+{
+  "name": "subdict",
+  "version": "0.4.1",
+  "description": "SubDict — SubJump 的逐词英汉词典数据与查询库",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./src/dict.ts",
+  "types": "./src/dict.ts",
+  "exports": {
+    ".": "./src/dict.ts"
+  },
+  "scripts": {
+    "dict:build": "node scripts/build-dict.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
